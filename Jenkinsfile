@@ -1,7 +1,7 @@
 pipeline{
     agent any
 
-    environment {
+    // environment {
         // SONAR_PROJECT_KEY = 'LLMOPS'
 		// SONAR_SCANNER_HOME = tool 'Sonarqube'
         // AWS_REGION = 'us-east-1'
