@@ -26,7 +26,7 @@ pipeline{
                 withSonarQubeEnv('Sonarqube') {
                     sh '''
                         $SONAR_SCANNER_HOME/bin/sonar-scanner \
-                        -Dsonar.projectKey=LLMOPS \
+                        -Dsonar.projectKey=llmops \
                         -Dsonar.sources=. \
                         -Dsonar.host.url="$SONAR_HOST_URL" \
                         -Dsonar.token="$SONAR_TOKEN"
