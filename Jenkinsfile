@@ -35,7 +35,7 @@ pipeline{
             }
         }
     }
-    '''
+    
     // stage('Build and Push Docker Image to ECR') {
     //         steps {
     //             withCredentials([[$class: 'AmazonWebServicesCredentialsBinding', credentialsId: 'aws-token']]) {
